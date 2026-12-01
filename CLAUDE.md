@@ -50,6 +50,9 @@ Audience: Bangla speakers in Bangladesh and abroad. Domain: englisheffectbd.com.
   `assets/js/packages.js` builds the package cards on pte.html/ielts.html (`data-packages`),
   module.html (`data-package-page`), the enroll dropdown (`#f-course`) and "From ৳…"
   (`data-pkg-from`). Load order: courses-data.js, packages.js, main.js.
+- `free-videos.html`: free YouTube classes (Speaking, Writing, Reading groups). Each video is a
+  `.vcard` with `data-yt="<video id>"`; `assets/js/videos.js` swaps the thumbnail for the player on
+  click. The home page shows 3 of them (section after "Today on English Effect").
 - `assets/js/typing.js`: typing speed test. `assets/js/kids-game.js`: kids spelling game.
 - PWA: `manifest.webmanifest`, `sw.js` (network first, offline fallback `offline.html`),
   `assets/images/icons/` (app icons). SEO: `robots.txt`, `sitemap.xml`.
@@ -69,8 +72,9 @@ Audience: Bangla speakers in Bangladesh and abroad. Domain: englisheffectbd.com.
 - The client is Islamic: kids content uses no human or animal faces and no music.
 - Keep animations purposeful and respect `prefers-reduced-motion`.
 - Every page must work at phone width (about 390px) with no horizontal scroll.
-- Credential titles: write them exactly as printed on the certificate. Do not call him
-  "Certified Instructor"; the certificates are teacher-training completions.
+- Credential titles on the certificate cards: write them exactly as printed on the certificate.
+  His role line (since Nov 2026) is "Pearson Certified PTE Instructor, IDP Certified IELTS Instructor,
+  Former Peer Tutor, Department of English, BUP". Name: Ali Jaker (Nirob).
 - Images: always set width, height and a meaningful alt. `loading="lazy"` except the header
   logo and the photo at the top of instructor.html.
 - Cards use the shared tokens in `:root` (`--card-pad`, `--card-lift`, `--card-shadow`, `--card-move`).
@@ -127,6 +131,12 @@ Audience: Bangla speakers in Bangladesh and abroad. Domain: englisheffectbd.com.
    if the cheapest price changes.)
 - Duration and classes per week are in the same entry (`duration`, `classes`).
 - Practise lists use `groups`; only use task names that are on pte.html / ielts.html.
+- PTE packages (Nov 2026) have extra fields: `regular` (old price, shown struck out), `offer`
+  (discount condition or ""), `start`, `batch`, `payment`, `features` (Bangla list on module.html).
+  PTE has `compare: false` (no "৪টা মডিউল" line). The PTE course facts are ALSO written in
+  pte.html: the side card, the PTE FAQ section and its FAQPage JSON-LD. Change them together.
+- PTE courses: one-to-one (1:1 Premium Mentorship), full (PTE Special Full Course), writing,
+  reading, crash (2-Day Crash Course). module=speaking/listening for PTE no longer exist.
 
 ## How to add a new certificate
 1. Put the full image and a smaller copy named `<name>-thumb.jpg` (about 600px wide) in
