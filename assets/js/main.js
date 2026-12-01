@@ -61,7 +61,8 @@ var SITE = {
           '<a href="mock-test.html" data-nav="mock">Mock Test</a>' +
           '<div class="drop drop-sm" data-nav="tools"><button type="button" aria-expanded="false">Free Tools <span class="free-chip">FREE</span> <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>' +
             '<div class="drop-panel">' +
-              '<a href="level-test.html"><span class="chip c-spoken">TEST</span><span><b>Free Level Test <span class="new-chip">NEW</span></b><small>20 questions, about 10 min</small></span></a>' +
+              '<a href="free-videos.html"><span class="chip c-pte"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span><b>Free Video Classes <span class="new-chip">NEW</span></b><small>PTE Speaking, Writing, Reading</small></span></a>' +
+              '<a href="level-test.html"><span class="chip c-spoken">TEST</span><span><b>Free Level Test</b><small>20 questions, about 10 min</small></span></a>' +
               '<a href="ielts-calculator.html"><span class="chip c-ielts">7.0</span><span><b>IELTS Band Calculator</b><small>Overall band from 4 scores</small></span></a>' +
               '<a href="pte-calculator.html"><span class="chip c-pte">PTE</span><span><b>PTE Score Checker</b><small>Your score vs your target</small></span></a>' +
               '<a href="games.html"><span class="chip c-kids">PLAY</span><span><b>Practice Games</b><small>Typing test, spelling game</small></span></a>' +
@@ -114,7 +115,7 @@ var SITE = {
             '<p class="tagline">Your English Can Take You Further</p>' +
             '<p class="small bn">দেশে ও প্রবাসে বাংলাভাষী student দের জন্য PTE, IELTS আর Spoken English।</p></div>' +
           '<div><h4>Courses</h4><a href="pte.html">PTE Academic</a><a href="ielts.html">IELTS</a><a href="spoken.html">Spoken English</a><a href="kids.html">Kids English</a></div>' +
-          '<div><h4>Learn</h4><a href="free-class.html">Free live class</a><a href="games.html">Practice games</a><a href="ielts-calculator.html">IELTS calculator</a><a href="pte-calculator.html">PTE calculator</a><a href="instructor.html">Instructor</a><a href="enroll.html">How to enroll</a><a href="faq.html">FAQ</a></div>' +
+          '<div><h4>Learn</h4><a href="free-class.html">Free live class</a><a href="free-videos.html">Free PTE video classes</a><a href="games.html">Practice games</a><a href="ielts-calculator.html">IELTS calculator</a><a href="pte-calculator.html">PTE calculator</a><a href="instructor.html">Instructor</a><a href="enroll.html">How to enroll</a><a href="faq.html">FAQ</a></div>' +
           '<div><h4>Connect</h4><a href="' + SITE.youtube + '" target="_blank" rel="noopener">YouTube</a><a href="' + SITE.facebook + '" target="_blank" rel="noopener">Facebook</a><a href="' + SITE.whatsappGroup + '" target="_blank" rel="noopener">WhatsApp group</a><a href="contact.html">Contact</a></div>' +
         '</div>' +
         '<p class="copy"><span>© ' + new Date().getFullYear() + ' English Effect</span><span>' + SITE.domain + '</span></p>' +
@@ -136,7 +137,7 @@ var SITE = {
   document.querySelectorAll("[data-wa]").forEach(function (a) { a.href = "https://wa.me/" + SITE.whatsappNumber; });
 
   /* ---------- 5. Active menu item ---------- */
-  var map = { home: "home", courses: "courses", pte: "courses", ielts: "courses", spoken: "courses", kids: "courses", free: "free", instructor: "about", faq: "about", contact: "about", games: "tools", typing: "tools", kids_game: "tools", tools: "tools", mock: "mock", module: "courses" };
+  var map = { home: "home", courses: "courses", pte: "courses", ielts: "courses", spoken: "courses", kids: "courses", free: "free", instructor: "about", faq: "about", contact: "about", games: "tools", typing: "tools", kids_game: "tools", tools: "tools", videos: "tools", mock: "mock", module: "courses" };
   var act = document.querySelector('[data-nav="' + map[page] + '"]');
   if (act) act.classList.add("active");
 

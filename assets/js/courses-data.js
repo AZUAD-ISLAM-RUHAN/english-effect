@@ -18,7 +18,7 @@ var PACKAGES = {
 
     pte: {
       name: "PTE Academic", short: "PTE", page: "pte.html",
-      moduleNote: "PTE পরীক্ষায় Speaking আর Writing একসাথে একটা অংশে হয়।",
+      moduleNote: "",
       groups: {
         speaking:  { title: "Speaking", desc: "মাইক্রোফোনে কথা বলার task।",
                      items: ["Read Aloud", "Repeat Sentence", "Describe Image", "Re-tell Lecture", "Answer Short Question"] },
@@ -31,27 +31,93 @@ var PACKAGES = {
         mock:      { title: "Mock tests & feedback", desc: "পুরো পরীক্ষার মতো করে প্র্যাকটিস, তারপর কোথায় নম্বর কমছে সেটা ধরে ধরে ঠিক করা।",
                      items: [] }
       },
+      // PTE er 5 ta course (Nov 2026). regular = age er dam (kete dekhay), fee = ekhon koto.
+      // offer: dam komanor shorto (na thakle ""). facts: side card er tottho. features: ki ki pabe.
+      compare: false,
       packages: [
-        { module: "one-to-one", name: "One-to-One", kind: "private",
-          desc: "পুরো PTE কোর্স, প্রাইভেট ক্লাসে শুধু আপনার জন্য।",
+        { module: "one-to-one", name: "1:1 Premium Mentorship", kind: "private",
+          desc: "ব্যাচের ভিড়ে সময় নষ্ট না করে সরাসরি Ali Jaker স্যারের সাথে ওয়ান-টু-ওয়ান ক্লাস, আপনার সুবিধাজনক সময়ে।",
           practise: ["speaking", "writing", "reading", "listening", "mock"],
-          duration: "Ask on WhatsApp", classes: "Ask on WhatsApp", fee: 16000 },
-        { module: "full", name: "Full Course", kind: "full",
-          desc: "পুরো PTE কোর্স, গ্রুপ লাইভ ক্লাসে। প্রতিটা task এর নিয়ম, টেমপ্লেট আর সময় ভাগ করা শিখে আসল ফরম্যাটে প্র্যাকটিস।",
+          duration: "আপনার সুবিধাজনক সময়ে", classes: "১২টি ক্লাস, প্রতিটি ১.৫ ঘণ্টা",
+          batch: "শুধু আপনি (১:১), আসন সীমিত", start: "আপনার সুবিধাজনক সময়ে", payment: "bKash / Bank",
+          regular: 20000, fee: 16999, offer: "",
+          features: [
+            "১২টি Intensive ক্লাস, প্রতিটি ১.৫ ঘণ্টা (সম্পূর্ণ ওয়ান-টু-ওয়ান)",
+            "Customized Learning: আপনার দুর্বলতা অনুযায়ী স্পেশাল স্টাডি প্ল্যান",
+            "Alfa PTE Premium: ১ মাসের প্রিমিয়াম সাবস্ক্রিপশন ফ্রি",
+            "এক্সক্লুসিভ PDF শিট ও দরকারি রিডিং ম্যাটেরিয়ালস",
+            "Real Exam Approach ও Hacks, শুধু থিওরি নয়",
+            "প্রতি ক্লাসের পর লাইভ ফিডব্যাক"
+          ] },
+        { module: "full", name: "PTE Special Full Course", kind: "full",
+          desc: "১.৫ মাসের একটি কোর্সেই শেষ করুন আপনার PTE জার্নি। ছোট ব্যাচে প্রতিটা task এর শর্ট কাট, স্ট্র্যাটেজি আর ফিডব্যাক।",
           practise: ["speaking", "writing", "reading", "listening", "mock"],
-          duration: "Ask on WhatsApp", classes: "Ask on WhatsApp", fee: 9000 },
-        { module: "speaking", name: "Speaking", kind: "module",
-          desc: "মাইক্রোফোনে কথা বলার task।", practise: ["speaking"],
-          duration: "Ask on WhatsApp", classes: "Ask on WhatsApp", fee: 3000 },
-        { module: "writing", name: "Writing", kind: "module",
-          desc: "টাইপ করে লেখার task।", practise: ["writing"],
-          duration: "Ask on WhatsApp", classes: "Ask on WhatsApp", fee: 3000 },
-        { module: "reading", name: "Reading", kind: "module",
-          desc: "স্ক্রিনে পড়া, শব্দ বসানো আর প্যারাগ্রাফ সাজানো।", practise: ["reading"],
-          duration: "Ask on WhatsApp", classes: "Ask on WhatsApp", fee: 3000 },
-        { module: "listening", name: "Listening", kind: "module",
-          desc: "অডিও শুনে লেখা, বেছে নেওয়া আর ভুল শব্দ ধরা।", practise: ["listening"],
-          duration: "Ask on WhatsApp", classes: "Ask on WhatsApp", fee: 3000 }
+          duration: "১.৫ মাস", classes: "১২টি ক্লাস, প্রতিটি ১.৫ ঘণ্টা",
+          batch: "প্রতি ব্যাচে ৫-৭ জন", start: "প্রতি মাসের ৬ ও ১৮ তারিখ", payment: "bKash Personal (Send Money)",
+          regular: 12000, fee: 9000, offer: "",
+          features: [
+            "১২টি ক্লাস, প্রতিটি ১.৫ ঘণ্টা",
+            "ইনডিভিজুয়াল ফিডব্যাক",
+            "শর্ট কাট ও নোট টেইকিং স্ট্র্যাটেজি",
+            "গুরুত্বপূর্ণ Grammar",
+            "স্টাডি ম্যাটেরিয়ালস",
+            "ক্লাস রেকর্ড",
+            "ডেডিকেটেড হোয়াটসঅ্যাপ গ্রুপ",
+            "১ মাসের প্রিমিয়াম পোর্টাল একদম ফ্রি",
+            "মক টেস্ট এনালাইসিস",
+            "প্রতি ব্যাচে মাত্র ৫-৭ জন"
+          ] },
+        { module: "writing", name: "PTE Only Writing", kind: "module",
+          desc: "৫টি ক্লাসে Write Essay, SST, SWT আর WFD এর প্রোভেন স্ট্রাকচার ও স্ট্র্যাটেজি।",
+          practise: ["writing"],
+          duration: "৫টি ক্লাস", classes: "৫টি ক্লাস, প্রতিটি ১.৫ ঘণ্টা",
+          // TODO: porer batch er tarikh pele start e boshao (Batch 12 chilo 29 Nov, 9:30 PM)
+          batch: "প্রতি ব্যাচে ৮-১০ জন", start: "পরের ব্যাচের তারিখ WhatsApp এ জানুন", payment: "bKash Personal (Send Money)",
+          regular: 3000, fee: 2500, offer: "ভিডিওতে 'English Effect' কমেন্ট করলেই ৳500 ফ্ল্যাট ডিসকাউন্ট",
+          features: [
+            "Write Essay এর ৪টা প্রোভেন Structure",
+            "Idea Generation Strategy",
+            "SST এর প্রোভেন Structure",
+            "30 Grammatical Rules ও 200 Vocabularies",
+            "SWT এর শর্ট কাট",
+            "WFD এর Strategy ও Note Taking টেকনিক",
+            "Time Management",
+            "মক এনালাইসিস",
+            "ক্লাস রেকর্ড ও ডেডিকেটেড হোয়াটসঅ্যাপ গ্রুপ",
+            "প্রতি ব্যাচে মাত্র ৮-১০ জন"
+          ] },
+        { module: "reading", name: "PTE Reading", kind: "module",
+          desc: "৫টি ক্লাসেই আপনার PTE Reading স্কোরে ভারসাম্য আনুন ইনশাআল্লাহ।",
+          practise: ["reading"],
+          duration: "৫টি ক্লাস", classes: "৫টি ক্লাস",
+          batch: "প্রতি ব্যাচে ৮-১০ জন", start: "প্রতি মাসের ৮ ও ২০ তারিখ", payment: "bKash Personal (Send Money)",
+          regular: 3000, fee: 2500, offer: "ভিডিওতে 'English Effect' কমেন্ট করলেই ৳500 ফ্ল্যাট ডিসকাউন্ট",
+          features: [
+            "Fill in the Blanks এর Proper Strategy",
+            "25-30 Fill in the Blanks এনালাইসিস",
+            "30 Grammatical Rules",
+            "Understanding Content Strategy",
+            "200 Vocabularies ও 180 Collocations List",
+            "Re-order Paragraph Easy Method",
+            "SWT এর শর্ট কাট ও HIW এর স্ট্র্যাটেজি",
+            "Time Management",
+            "মক এনালাইসিস",
+            "ক্লাস রেকর্ড ও ডেডিকেটেড হোয়াটসঅ্যাপ গ্রুপ",
+            "প্রতি ব্যাচে ৮-১০ জন"
+          ] },
+        { module: "crash", name: "2-Day PTE Crash Course", kind: "module",
+          desc: "২ দিনে ৫ ঘণ্টার ক্র্যাশ কোর্স: প্রোভেন স্ট্র্যাটেজি, স্ট্রাকচার আর প্রিমিয়াম PDF।",
+          practise: ["speaking", "writing", "reading", "listening"],
+          duration: "২ দিন (মোট ৫ ঘণ্টা)", classes: "শুক্রবার সকাল ৯-১২টা, শনিবার রাত ৯-১১টা",
+          batch: "রেজিস্ট্রেশন বৃহস্পতিবার সন্ধ্যা ৬টা পর্যন্ত", start: "প্রতি সপ্তাহের শুক্র ও শনিবার", payment: "bKash Personal (Send Money)",
+          regular: 2500, fee: 1500, offer: "ভিডিওতে 'English Effect' কমেন্ট করলেই ৳1000 ফ্ল্যাট ডিসকাউন্ট",
+          features: [
+            "সকল প্রোভেন স্ট্র্যাটেজি ও স্ট্রাকচার",
+            "প্রিমিয়াম পিডিএফ",
+            "ক্লাস রেকর্ড",
+            "ডেডিকেটেড হোয়াটসঅ্যাপ গ্রুপ",
+            "কম্ফোর্টেবল টাইম: শুক্রবার সকাল ৯-১২টা, শনিবার রাত ৯-১১টা"
+          ] }
       ]
     },
 
